@@ -1,0 +1,14 @@
+Actual distance travelled
+Given:
+- Original speed = 10 km/hr
+- Increased speed = 14 km/hr
+- Extra distance = 20 km
+  
+Formula:  Distance = Speed \times Time
+
+Step 1: Difference in speed = 14 − 10 = 4 km/hr.
+
+Step 2:  Time = 20/4 = 5
+
+Step 3: Actual distance:
+        distance = 10 x 5 = 50
